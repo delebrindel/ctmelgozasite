@@ -109,7 +109,7 @@ export const packages = {
       duration: "Set during the assessment. Each sprint has a fixed scope and end date before work starts.",
       faq: [
         { q: "Do you rewrite systems from scratch?", a: "Rarely. I prefer incremental migration, replacing parts of the system while it stays in production, as I did when moving 12 platforms off a PHP monolith." },
-        { q: "Which stacks do you work with?", a: "PHP and Laravel, Node.js, NestJS and Express, React, Next.js, Vue, and Angular, plus Docker, Kubernetes, and AWS." },
+        { q: "Which stacks do you work with?", a: "PHP and Laravel, Node.js, NestJS and Express, React, Next.js, Vue, and Angular, plus Docker, Kubernetes, AWS, and Azure." },
         { q: "Do we need the Diagnostic first?", a: "No, but I need an initial technical assessment to quote the sprint. If you already did the Diagnostic, that is the assessment." },
         { q: "Will our team be able to maintain the result?", a: "That is the goal. Your developers review the pull requests, and the handover includes documentation and tests." },
       ],

@@ -60,7 +60,7 @@ export const experience: Experience[] = [
   },
 ];
 
-export const skills = ['React', 'TypeScript', 'Node.js', 'NestJS', 'Next.js', 'GraphQL', 'Kubernetes', 'Micro-frontends'];
+export const skills = ['React', 'TypeScript', 'Node.js', 'NestJS', 'Next.js', 'GraphQL', 'Kubernetes', 'AWS', 'Azure', 'Micro-frontends'];
 export const cvSummary = 'Senior Full Stack Developer and Technical Lead with web development experience since 2010. Specializes in modernizing legacy platforms into sustainable, long-term products: evolving monolithic applications into modular, microservice-based architectures with React, TypeScript, Node.js, and NestJS. Builds reusable component systems and APIs, and leads technology migrations across development teams.';
 export const education = 'Bachelor of Science, IT Solutions (Coding, DBA, Networking), Universidad La Salle Cuernavaca';
 export const languages = ['Spanish (native)', 'English (fluent)'];

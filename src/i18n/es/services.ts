@@ -79,7 +79,7 @@ export const packages = {
       duration: "Se define en la evaluación. Cada sprint tiene un alcance y una fecha de cierre fijos antes de empezar.",
       faq: [
         { q: "¿Reescribes los sistemas desde cero?", a: "Rara vez. Prefiero la migración incremental, reemplazando partes del sistema mientras sigue en producción, como al sacar 12 plataformas de un monolito PHP." },
-        { q: "¿Con qué stacks trabajas?", a: "PHP y Laravel, Node.js, NestJS y Express, React, Next.js, Vue y Angular, además de Docker, Kubernetes y AWS." },
+        { q: "¿Con qué stacks trabajas?", a: "PHP y Laravel, Node.js, NestJS y Express, React, Next.js, Vue y Angular, además de Docker, Kubernetes, AWS y Azure." },
         { q: "¿Necesitamos el Diagnóstico primero?", a: "No, pero necesito una evaluación técnica inicial para cotizar el sprint. Si ya hicieron el Diagnóstico, esa es la evaluación." },
         { q: "¿Mi equipo podrá mantener el resultado?", a: "Ese es el objetivo. Tus desarrolladores revisan los pull requests y la entrega incluye documentación y pruebas." },
       ],
