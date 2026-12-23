@@ -5,6 +5,7 @@
   --bg: #0b0a22;
   --card: #15133a;
   --border: #2e2a66;
+  --field-border: #6b68a8;
   --text: #dcdcf5;
   --muted: #a7a5d6;
   --dim: #7c7aae;
@@ -1598,7 +1599,7 @@ button.phone:focus-visible {
   font: inherit;
   color: var(--text);
   background: var(--card);
-  border: 1px solid var(--border);
+  border: 1px solid var(--field-border);
   border-radius: 8px;
   padding: 0.6rem 0.75rem;
 }
