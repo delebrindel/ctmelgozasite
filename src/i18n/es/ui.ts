@@ -31,7 +31,7 @@ export const ui: typeof EnUi = {
   },
   privacy: {
     title: 'Aviso de privacidad',
-    description: 'Cómo maneja este sitio tus datos: el formulario de contacto, Google Analytics y Google Fonts.',
+    description: 'Cómo maneja este sitio tus datos: el formulario de contacto y Google Analytics.',
     eyebrow: 'Legal',
     h1: 'Aviso de privacidad',
     sections: [
@@ -54,9 +54,9 @@ export const ui: typeof EnUi = {
         ],
       },
       {
-        heading: 'Google Fonts',
+        heading: 'Tipografías',
         paragraphs: [
-          'El sitio carga las tipografías Inter y JetBrains Mono desde Google Fonts. Tu navegador envía una solicitud a Google, que puede ver tu dirección IP.',
+          'El sitio sirve él mismo las tipografías Inter y JetBrains Mono. Cargar una página no envía solicitudes de tipografías a Google.',
         ],
       },
       {

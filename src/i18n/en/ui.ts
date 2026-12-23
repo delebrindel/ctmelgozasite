@@ -29,7 +29,7 @@ export const ui = {
   },
   privacy: {
     title: 'Privacy notice',
-    description: 'How this site handles your data: the contact form, Google Analytics, and Google Fonts.',
+    description: 'How this site handles your data: the contact form and Google Analytics.',
     eyebrow: 'Legal',
     h1: 'Privacy notice',
     sections: [
@@ -52,9 +52,9 @@ export const ui = {
         ],
       },
       {
-        heading: 'Google Fonts',
+        heading: 'Fonts',
         paragraphs: [
-          'The site loads the Inter and JetBrains Mono fonts from Google Fonts. Your browser sends a request to Google, which can see your IP address.',
+          'The site serves the Inter and JetBrains Mono fonts itself. Loading a page sends no font request to Google.',
         ],
       },
       {
